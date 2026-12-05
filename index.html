@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>B2B SaaS & DevTool Founders Intelligence — 986 Verified Leads</title>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --panel: #131a27;
+      --border: #232f46;
+      --text: #e6edf7;
+      --muted: #93a4bd;
+      --accent: #10b981;
+      --accent-hover: #059669;
+      --badge: #1e293b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Inter, -apple-system, system-ui, sans-serif; }
+    body { background: var(--bg); color: var(--text); line-height: 1.55; padding: 32px 18px 64px; }
+    .wrap { max-width: 1120px; margin: 0 auto; }
+    .hero { background: linear-gradient(145deg, #131a27 0%, #0f172a 100%); border: 1px solid var(--border); border-radius: 16px; padding: 36px; margin-bottom: 28px; }
+    .tag { display: inline-block; background: rgba(16,185,129,0.14); color: #34d399; border: 1px solid rgba(16,185,129,0.35); padding: 4px 12px; border-radius: 999px; font-size: 12px; font-weight: 600; margin-bottom: 14px; }
+    h1 { font-size: 32px; letter-spacing: -0.02em; margin-bottom: 12px; }
+    .sub { color: var(--muted); max-width: 760px; font-size: 16px; margin-bottom: 24px; }
+    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px; margin-bottom: 26px; }
+    .stat { background: rgba(255,255,255,0.03); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+    .stat b { display: block; font-size: 26px; color: #fff; }
+    .stat span { font-size: 13px; color: var(--muted); }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+    .btn { display: inline-block; background: var(--accent); color: #04130d; font-weight: 700; text-decoration: none; padding: 13px 24px; border-radius: 10px; font-size: 15px; transition: 0.15s; }
+    .btn:hover { background: var(--accent-hover); color: #fff; }
+    .btn-sec { background: transparent; color: var(--text); border: 1px solid var(--border); }
+    .btn-sec:hover { background: #1e293b; }
+    .filter-bar { display: flex; gap: 8px; flex-wrap: wrap; margin: 22px 0 14px; }
+    .chip { background: var(--panel); color: var(--muted); border: 1px solid var(--border); padding: 7px 14px; border-radius: 8px; cursor: pointer; font-size: 13px; font-weight: 600; }
+    .chip.active { background: #1e293b; color: #34d399; border-color: #34d399; }
+    .table-box { background: var(--panel); border: 1px solid var(--border); border-radius: 14px; overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--border); white-space: nowrap; }
+    th { color: var(--muted); font-weight: 600; background: rgba(0,0,0,0.2); }
+    .score { background: rgba(16,185,129,0.16); color: #34d399; padding: 2px 8px; border-radius: 6px; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <div class="tag">FRESH EU-DSA & MANIFEST VERIFIED B2B INTELLIGENCE</div>
+      <h1>986 Verified SaaS, Extension & DevTool Founder Leads</h1>
+      <p class="sub">Direct decision-maker emails, corporate legal entities, install velocity, and M&A acquisition signals across Chrome Web Store, Atlassian Jira/Confluence, JetBrains, and VSCode.</p>
+      <div class="stats">
+        <div class="stat"><b>986</b><span>100% Unique Verified Emails</span></div>
+        <div class="stat"><b>369</b><span>High-Score M&A Targets (70+)</span></div>
+        <div class="stat"><b>86</b><span>Direct Enterprise Vendor Phones</span></div>
+        <div class="stat"><b>$25</b><span>Instant CSV + JSON Download</span></div>
+      </div>
+      <div class="cta-row">
+        <a class="btn" href="#checkout" id="buyBtn">Download Full 986-Lead CSV + JSON ($25)</a>
+        <a class="btn btn-sec" href="https://apify.com/pure_pluto_khs" target="_blank" rel="noopener">Run Live Custom Scrapers on Apify &rarr;</a>
+      </div>
+    </div>
+
+    <h2>Live Unmasked Sample Preview (24 of 986 Verified Leads)</h2>
+    <div class="filter-bar" id="filters">
+      <button class="chip active" data-eco="ALL">All Ecosystems</button>
+      <button class="chip" data-eco="Chrome Web Store">Chrome Web Store</button>
+      <button class="chip" data-eco="Atlassian Marketplace">Atlassian Jira</button>
+      <button class="chip" data-eco="JetBrains Marketplace">JetBrains</button>
+      <button class="chip" data-eco="VSCode Marketplace">VSCode</button>
+    </div>
+
+    <div class="table-box">
+      <table>
+        <thead>
+          <tr>
+            <th>Ecosystem</th>
+            <th>Product</th>
+            <th>Founder / Vendor</th>
+            <th>Verified Email</th>
+            <th>Installs / Users</th>
+            <th>Signal</th>
+            <th>Score</th>
+          </tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script>
+    const DATA = [{"lead_id": "B2B-0029", "ecosystem": "Chrome Web Store", "product_name": "AMZ Seller Browser", "founder_or_vendor": "", "legal_entity": "", "verified_email": "raz.lachyani@gmail.com", "phone": "", "website_or_repo": "", "active_users_or_installs": "40000", "rating": "2.61", "review_count": "174", "pricing_model": "EXTENSION_SAAS", "opportunity_signal": "ABANDONED_CASH_COW", "deal_score": "100", "location": "", "marketplace_url": "https://chromewebstore.google.com/detail/_/klgpelgeohjghmccooegimcfhanlnngc"}, {"lead_id": "B2B-0034", "ecosystem": "Chrome Web Store", "product_name": "Shopify Theme Inspector for Chrome", "founder_or_vendor": "", "legal_entity": "", "verified_email": "chrome-apps@shopify.com", "phone": "", "website_or_repo": "shopify.com", "active_users_or_installs": "30000", "rating": "2.03", "review_count": "65", "pricing_model": "EXTENSION_SAAS", "opportunity_signal": "ABANDONED_CASH_COW", "deal_score": "100", "location": "", "marketplace_url": "https://chromewebstore.google.com/detail/_/fndnankcflemoafdeboboehphmiijkgp"}, {"lead_id": "B2B-0035", "ecosystem": "Chrome Web Store", "product_name": "Easy Web Data Scraper", "founder_or_vendor": "", "legal_entity": "", "verified_email": "wuhenlove1993@gmail.com", "phone": "", "website_or_repo": "", "active_users_or_installs": "30000", "rating": "3.71", "review_count": "100", "pricing_model": "EXTENSION_SAAS", "opportunity_signal": "ABANDONED_CASH_COW", "deal_score": "100", "location": "", "marketplace_url": "https://chromewebstore.google.com/detail/_/mndkmbnkepbhdlkhlofdfcmgflbjggnl"}, {"lead_id": "B2B-0036", "ecosystem": "Chrome Web Store", "product_name": "NoCoding Data Scraper - Easy Web Scraping", "founder_or_vendor": "", "legal_entity": "", "verified_email": "minirpa@gmail.com", "phone": "", "website_or_repo": "minirpa.net", "active_users_or_installs": "30000", "rating": "3.65", "review_count": "176", "pricing_model": "EXTENSION_SAAS", "opportunity_signal": "ABANDONED_CASH_COW", "deal_score": "100", "location": "woodlands driver 14 #597 | Singapore 730535 | Singapore", "marketplace_url": "https://chromewebstore.google.com/detail/_/ojaffphbffmdaicdkahnmihipclmepok"}, {"lead_id": "B2B-0040", "ecosystem": "Chrome Web Store", "product_name": "Free Screen Recorder", "founder_or_vendor": "", "legal_entity": "", "verified_email": "deepsidh912@gmail.com", "phone": "", "website_or_repo": "", "active_users_or_installs": "20000", "rating": "3.38", "review_count": "29", "pricing_model": "EXTENSION_SAAS", "opportunity_signal": "ABANDONED_CASH_COW", "deal_score": "100", "location": "", "marketplace_url": "https://chromewebstore.google.com/detail/_/ppnhmbecmjohhacmbjcefmmfhanjecaa"}, {"lead_id": "B2B-0043", "ecosystem": "Chrome Web Store", "product_name": "SimplyTrends - Shopify Spy & Dropship Scraper", "founder_or_vendor": "", "legal_entity": "", "verified_email": "hello@simplytrends.co", "phone": "", "website_or_repo": "simplytrends.co", "active_users_or_installs": "10000", "rating": "3.65", "review_count": "57", "pricing_model": "EXTENSION_SAAS", "opportunity_signal": "ABANDONED_CASH_COW", "deal_score": "100", "location": "", "marketplace_url": "https://chromewebstore.google.com/detail/_/kajbojdeijchbhbodifhaigbnbodjahj"}, {"lead_id": "B2B-0045", "ecosystem": "Chrome Web Store", "product_name": "LinkedIn to Resume, by CVGist", "founder_or_vendor": "Michael Ramos", "legal_entity": "MRXTek", "verified_email": "support@cvgist.com", "phone": "", "website_or_repo": "cvgist.com", "active_users_or_installs": "8000", "rating": "3.56", "review_count": "18", "pricing_model": "EXTENSION_SAAS", "opportunity_signal": "ABANDONED_CASH_COW", "deal_score": "100", "location": "3989 Norton Place | UNIT 305 | Fairfax, VA 22030 | US", "marketplace_url": "https://chromewebstore.google.com/detail/_/bhdcmampnnhholkenaahdeaddmodmeem"}, {"lead_id": "B2B-0048", "ecosystem": "Chrome Web Store", "product_name": "Shopify Analyzer", "founder_or_vendor": "", "legal_entity": "", "verified_email": "ixspyinc@gmail.com", "phone": "", "website_or_repo": "", "active_users_or_installs": "6000", "rating": "3.0", "review_count": "12", "pricing_model": "EXTENSION_SAAS", "opportunity_signal": "ABANDONED_CASH_COW", "deal_score": "100", "location": "", "marketplace_url": "https://chromewebstore.google.com/detail/_/mimblplopkjaomdgamffaolcogmnfkfh"}, {"lead_id": "B2B-0049", "ecosystem": "Chrome Web Store", "product_name": "Click To Call Chrome Extension", "founder_or_vendor": "TechExtension", "legal_entity": "IT", "verified_email": "support@techextension.com", "phone": "", "website_or_repo": "http://www.techextension.com/", "active_users_or_installs": "6000", "rating": "3.36", "review_count": "14", "pricing_model": "EXTENSION_SAAS", "opportunity_signal": "ABANDONED_CASH_COW", "deal_score": "100", "location": "Vapi | vapi, Gujarat 396185 | IN", "marketplace_url": "https://chromewebstore.google.com/detail/_/cacalbbpkmcjpnlcjanfmmnffddhibhc"}, {"lead_id": "B2B-0051", "ecosystem": "Chrome Web Store", "product_name": "Woocommerce Scraper", "founder_or_vendor": "", "legal_entity": "", "verified_email": "woocommerce.scraper.com@gmail.com", "phone": "", "website_or_repo": "woocommerce-scraper.com", "active_users_or_installs": "5000", "rating": "3.09", "review_count": "32", "pricing_model": "EXTENSION_SAAS", "opportunity_signal": "ABANDONED_CASH_COW", "deal_score": "100", "location": "", "marketplace_url": "https://chromewebstore.google.com/detail/_/ffdildeckkmjekfboehfjlknafaohlfb"}, {"lead_id": "B2B-0052", "ecosystem": "Atlassian Marketplace", "product_name": "ESU Lite: Epic reports for time, status & resolution values", "founder_or_vendor": "APTIS GmbH & Co. KG", "legal_entity": "APTIS GmbH & Co. KG", "verified_email": "info@aptis.support", "phone": "+4928259169000", "website_or_repo": "https://go.epicsumup.com/35c4at", "active_users_or_installs": "2717", "rating": "2.99", "review_count": "43", "pricing_model": "B2B_ENTERPRISE_SAAS", "opportunity_signal": "VULNERABLE_ENTERPRISE_COMPETITOR", "deal_score": "100", "location": "", "marketplace_url": "https://marketplace.atlassian.com/apps/1213331"}, {"lead_id": "B2B-0053", "ecosystem": "Atlassian Marketplace", "product_name": "Sprint Capacity Planning & Tracking", "founder_or_vendor": "Add-On Experts Center", "legal_entity": "Add-On Experts Center", "verified_email": "support@addonexpertscenter.com", "phone": "+972-3-7986990", "website_or_repo": "https://practiproject.atlassian.net/servicedesk/customer/portal/4", "active_users_or_installs": "615", "rating": "3.21", "review_count": "28", "pricing_model": "B2B_ENTERPRISE_SAAS", "opportunity_signal": "VULNERABLE_ENTERPRISE_COMPETITOR", "deal_score": "100", "location": "", "marketplace_url": "https://marketplace.atlassian.com/apps/1217495"}, {"lead_id": "B2B-0054", "ecosystem": "Atlassian Marketplace", "product_name": "GitHub Links for Jira", "founder_or_vendor": "Move Work Forward", "legal_entity": "Move Work Forward", "verified_email": "support@moveworkforward.com", "phone": "+18886644380", "website_or_repo": "https://moveworkforward.atlassian.net/servicedesk/customer/portal/1", "active_users_or_installs": "578", "rating": "2.66", "review_count": "8", "pricing_model": "B2B_ENTERPRISE_SAAS", "opportunity_signal": "VULNERABLE_ENTERPRISE_COMPETITOR", "deal_score": "100", "location": "", "marketplace_url": "https://marketplace.atlassian.com/apps/1217566"}, {"lead_id": "B2B-0115", "ecosystem": "Atlassian Marketplace", "product_name": "Timesheet Tracking for Jira", "founder_or_vendor": "Cappsule", "legal_entity": "Cappsule", "verified_email": "info@cappsule.io", "phone": "0041 76 221 62 24", "website_or_repo": "https://cappsule.atlassian.net/servicedesk/customer/portal/5", "active_users_or_installs": "12266", "rating": "4.37", "review_count": "251", "pricing_model": "B2B_ENTERPRISE_SAAS", "opportunity_signal": "ESTABLISHED_B2B_CASH_COW", "deal_score": "90", "location": "", "marketplace_url": "https://marketplace.atlassian.com/apps/1216988"}, {"lead_id": "B2B-0140", "ecosystem": "Atlassian Marketplace", "product_name": "Worklogs - Time Tracking, Time Reports, Timesheets", "founder_or_vendor": "SolDevelo", "legal_entity": "SolDevelo", "verified_email": "apps-support@soldevelo.com", "phone": "+48 500 403 337", "website_or_repo": "https://soldevelo.atlassian.net/servicedesk/customer/portal/2", "active_users_or_installs": "5209", "rating": "4.51", "review_count": "105", "pricing_model": "B2B_ENTERPRISE_SAAS", "opportunity_signal": "ESTABLISHED_B2B_CASH_COW", "deal_score": "90", "location": "", "marketplace_url": "https://marketplace.atlassian.com/apps/1219004"}, {"lead_id": "B2B-0141", "ecosystem": "Atlassian Marketplace", "product_name": "Time in Status", "founder_or_vendor": "SaaSJet", "legal_entity": "SaaSJet", "verified_email": "contact@saasjet.com", "phone": "+1 888 396 0501", "website_or_repo": "https://saasjet.atlassian.net/servicedesk/customer/portal/1", "active_users_or_installs": "5121", "rating": "4.54", "review_count": "208", "pricing_model": "B2B_ENTERPRISE_SAAS", "opportunity_signal": "ESTABLISHED_B2B_CASH_COW", "deal_score": "90", "location": "", "marketplace_url": "https://marketplace.atlassian.com/apps/1219732"}, {"lead_id": "B2B-0142", "ecosystem": "Atlassian Marketplace", "product_name": "Smart Checklists for Jira", "founder_or_vendor": "TitanApps", "legal_entity": "TitanApps", "verified_email": "contact@titanapps.io", "phone": "+12539934142", "website_or_repo": "https://smart-checklist-for-jira.helpscoutdocs.com/article/122-faq-cloud#contact", "active_users_or_installs": "4724", "rating": "4.7", "review_count": "138", "pricing_model": "B2B_ENTERPRISE_SAAS", "opportunity_signal": "ESTABLISHED_B2B_CASH_COW", "deal_score": "90", "location": "", "marketplace_url": "https://marketplace.atlassian.com/apps/1216451"}, {"lead_id": "B2B-0143", "ecosystem": "Atlassian Marketplace", "product_name": "Timepiece - Time in Status for Jira", "founder_or_vendor": "OBSS", "legal_entity": "OBSS", "verified_email": "plugin@obss.tech", "phone": "0090 (216) 688 3436", "website_or_repo": "https://appsupport.obss.tech/?utm_source=marketplace&utm_medium=referral&utm_campaign=timepiece", "active_users_or_installs": "4227", "rating": "4.78", "review_count": "272", "pricing_model": "B2B_ENTERPRISE_SAAS", "opportunity_signal": "ESTABLISHED_B2B_CASH_COW", "deal_score": "90", "location": "", "marketplace_url": "https://marketplace.atlassian.com/apps/1211756"}, {"lead_id": "B2B-0144", "ecosystem": "Atlassian Marketplace", "product_name": "AURA Content Formatting Macros Tabs LaTeX HTML in Confluence", "founder_or_vendor": "Aura Apps (Seibert - appanvil) | Formatting, Intranet, Workflow, Approval, Table Filter, Analytics, Karma & Mantra", "legal_entity": "Aura Apps (Seibert - appanvil) | Formatting, Intranet, Workflow, Approval, Table Filter, Analytics, Karma & Mantra", "verified_email": "help@appanvil.atlassian.net", "phone": "+49 (611) 205 70 64", "website_or_repo": "https://appanvil.atlassian.net/servicedesk/customer/portals", "active_users_or_installs": "4056", "rating": "4.97", "review_count": "190", "pricing_model": "B2B_ENTERPRISE_SAAS", "opportunity_signal": "ESTABLISHED_B2B_CASH_COW", "deal_score": "90", "location": "", "marketplace_url": "https://marketplace.atlassian.com/apps/1221974"}, {"lead_id": "B2B-0145", "ecosystem": "Atlassian Marketplace", "product_name": "ConfiForms - Data Forms & Workflows for Confluence", "founder_or_vendor": "Vertuna LLC", "legal_entity": "Vertuna LLC", "verified_email": "vertuna@vertuna.com", "phone": "3725041082", "website_or_repo": "https://wiki.vertuna.com/display/VERTUNA/Support+Request+Form", "active_users_or_installs": "1799", "rating": "4.87", "review_count": "97", "pricing_model": "B2B_ENTERPRISE_SAAS", "opportunity_signal": "GROWING_B2B_ISV", "deal_score": "90", "location": "", "marketplace_url": "https://marketplace.atlassian.com/apps/1211860"}, {"lead_id": "B2B-0001", "ecosystem": "JetBrains Marketplace", "product_name": "Noctule, the Swift IDE", "founder_or_vendor": "joachim_ansorg", "legal_entity": "Joachim Ansorg", "verified_email": "mail@ja-dev.eu", "phone": "", "website_or_repo": "https://j-a.dev", "active_users_or_installs": "446454", "rating": "0.0", "review_count": "0", "pricing_model": "FREEMIUM", "opportunity_signal": "COMMERCIAL_DEVTOOL_VENDOR", "deal_score": "100", "location": "Mulsowstraße 16a, Lörrach, Germany", "marketplace_url": "https://plugins.jetbrains.com/plugin/22150-noctule-the-swift-ide"}, {"lead_id": "B2B-0005", "ecosystem": "JetBrains Marketplace", "product_name": "Fast Request – API Buddy(HTTP client)", "founder_or_vendor": "kings1990", "legal_entity": "DKingSoft", "verified_email": "darkings1990@gmail.com", "phone": "", "website_or_repo": "https://github.com/kings1990", "active_users_or_installs": "319501", "rating": "0.0", "review_count": "0", "pricing_model": "PAID", "opportunity_signal": "COMMERCIAL_DEVTOOL_VENDOR", "deal_score": "100", "location": "zhejiang ningbo yingzhou shuiyinjiangshan, Ningbo, China Mainland", "marketplace_url": "https://plugins.jetbrains.com/plugin/16988-fast-request--api-buddy-http-client-"}, {"lead_id": "B2B-0006", "ecosystem": "JetBrains Marketplace", "product_name": "Hybris Integration", "founder_or_vendor": "Hybris-Integration", "legal_entity": "Hybris Integration", "verified_email": "alexanderbartash@gmail.com", "phone": "", "website_or_repo": "https://plugins.jetbrains.com/plugin/7525-hybris-integration", "active_users_or_installs": "318008", "rating": "0.0", "review_count": "0", "pricing_model": "PAID", "opportunity_signal": "COMMERCIAL_DEVTOOL_VENDOR", "deal_score": "100", "location": "Fabrychna St, 6, Chernihiv, Ukraine", "marketplace_url": "https://plugins.jetbrains.com/plugin/7525-hybris-integration"}, {"lead_id": "B2B-0008", "ecosystem": "JetBrains Marketplace", "product_name": "Bitbucket Integration Pro", "founder_or_vendor": "majera", "legal_entity": "Majera Software", "verified_email": "support@majera-software.com", "phone": "", "website_or_repo": "http://majera-software.com/", "active_users_or_installs": "279215", "rating": "0.0", "review_count": "0", "pricing_model": "PAID", "opportunity_signal": "COMMERCIAL_DEVTOOL_VENDOR", "deal_score": "100", "location": "ul. Chust 1, Tashkent, Uzbekistan", "marketplace_url": "https://plugins.jetbrains.com/plugin/13538-bitbucket-integration-pro"}];
+    const tbody = document.getElementById('rows');
+    function render(eco) {
+      const list = eco === 'ALL' ? DATA : DATA.filter(x => x.ecosystem === eco);
+      tbody.innerHTML = list.map(r => `
+        <tr>
+          <td>${r.ecosystem}</td>
+          <td><b>${r.product_name.slice(0, 34)}</b></td>
+          <td>${(r.founder_or_vendor || r.legal_entity || '-').slice(0, 26)}</td>
+          <td><code>${r.verified_email}</code></td>
+          <td>${Number(r.active_users_or_installs || 0).toLocaleString()}</td>
+          <td>${r.opportunity_signal}</td>
+          <td><span class="score">${r.deal_score}</span></td>
+        </tr>
+      `).join('');
+    }
+    document.querySelectorAll('.chip').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.chip').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        render(btn.dataset.eco);
+      });
+    });
+    render('ALL');
+  </script>
+</body>
+</html>
